@@ -365,9 +365,9 @@ def draw_yolk():
             else:
                 set_px(x, y, c)
     # glossy dome highlight (specular)
-    fill_ellipse(cx - 42, cy - 46, 46, 26, (255, 244, 200), 150)
-    fill_ellipse(cx - 46, cy - 50, 26, 14, (255, 252, 235), 210)
-    disc(cx - 52, cy - 54, 6, (255, 255, 250), 235)
+    fill_ellipse(cx - 36, cy - 66, 30, 13, (255, 244, 200), 95)
+    fill_ellipse(cx - 40, cy - 68, 16, 7, (255, 252, 235), 140)
+    disc(cx - 44, cy - 70, 4, (255, 255, 250), 160)
     # thin darker rim line for the dome
     ring_ellipse(cx, cy, r, r, 3, (214, 118, 8), 120)
     # flaky salt + cracked pepper on the yolk
